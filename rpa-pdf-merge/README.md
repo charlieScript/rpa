@@ -2,12 +2,7 @@
 
 A lightweight, high-performance utility built with **Node.js** to efficiently merge multiple PDF documents. This script specifically tackles the challenge of combining a 10-page PDF and a 3-page PDF into a single, seamless 13-page document.
 
-## 📊 Performance Metrics
 
-| Target Requirement | Achieved Result | Status |
-| :--- | :--- | :--- |
-| Combine 10-page & 3-page PDFs | **13-page PDF Output** | ✅ Pass |
-| Process Efficiency | Fast in-memory execution | ✅ Pass |
 
 ## 🛠️ Tech Stack
 
@@ -21,9 +16,22 @@ A lightweight, high-performance utility built with **Node.js** to efficiently me
 
 ---
 
-## 📥 Setup & Installation
+## Setup & Installation
 
 **1. Clone the Repository:**
 ```bash
-git clone YOUR_REPO_URL_HERE
+
 cd rpa-pdf-merger
+npm install
+```
+
+## Usage 
+
+node index.js
+
+
+
+## Demonstrtation
+
+
+https://www.loom.com/share/f97f347014de4623ac460a8741f5cd19
