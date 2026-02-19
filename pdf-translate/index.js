@@ -2,7 +2,6 @@ import fs from 'fs';
 import { PDFParse } from 'pdf-parse';
 import translate from 'google-translate-api-x';
 import PDFDocument from 'pdfkit';
-import Tesseract from 'tesseract.js';
 
 const INPUT_FILE = 'korean_sample.pdf';
 const OUTPUT_FILE = 'translated_bilingual.pdf';

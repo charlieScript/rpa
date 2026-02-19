@@ -19,3 +19,7 @@ Native PDFs are compiled using absolute X/Y coordinate rendering rather than dyn
 2. Place your target Korean PDF in the root directory and name it `korean_sample.pdf`.
 3. Run the script: `node index.js`
 4. Retrieve your output file: `translated_english.pdf`.
+
+
+## Demonstration
+https://www.loom.com/share/557ebdcccc484f7795b0a8ed88757664
