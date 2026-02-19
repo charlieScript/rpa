@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "author": "Albert Einstein",
+    "text": "The world as we have created it is a process of our thinking. It cannot be changed without changing our thinking.",
+    "link": "https://quotes.toscrape.com/author/Albert-Einstein"
+  },
+  {
+    "id": 2,
+    "author": "J.K. Rowling",
+    "text": "It is our choices, Harry, that show what we truly are, far more than our abilities.",
+    "link": "https://quotes.toscrape.com/author/J-K-Rowling"
+  },
+  {
+    "id": 3,
+    "author": "Albert Einstein",
+    "text": "There are only two ways to live your life. One is as though nothing is a miracle. The other is as though everything is a miracle.",
+    "link": "https://quotes.toscrape.com/author/Albert-Einstein"
+  },
+  {
+    "id": 4,
+    "author": "Jane Austen",
+    "text": "The person, be it gentleman or lady, who has not pleasure in a good novel, must be intolerably stupid.",
+    "link": "https://quotes.toscrape.com/author/Jane-Austen"
+  },
+  {
+    "id": 5,
+    "author": "Marilyn Monroe",
+    "text": "Imperfection is beauty, madness is genius and it's better to be absolutely ridiculous than absolutely boring.",
+    "link": "https://quotes.toscrape.com/author/Marilyn-Monroe"
+  },
+  {
+    "id": 6,
+    "author": "Albert Einstein",
+    "text": "Try not to become a man of success. Rather become a man of value.",
+    "link": "https://quotes.toscrape.com/author/Albert-Einstein"
+  },
+  {
+    "id": 7,
+    "author": "André Gide",
+    "text": "It is better to be hated for what you are than to be loved for what you are not.",
+    "link": "https://quotes.toscrape.com/author/Andre-Gide"
+  },
+  {
+    "id": 8,
+    "author": "Thomas A. Edison",
+    "text": "I have not failed. I've just found 10,000 ways that won't work.",
+    "link": "https://quotes.toscrape.com/author/Thomas-A-Edison"
+  },
+  {
+    "id": 9,
+    "author": "Eleanor Roosevelt",
+    "text": "A woman is like a tea bag; you never know how strong it is until it's in hot water.",
+    "link": "https://quotes.toscrape.com/author/Eleanor-Roosevelt"
+  },
+  {
+    "id": 10,
+    "author": "Steve Martin",
+    "text": "A day without sunshine is like, you know, night.",
+    "link": "https://quotes.toscrape.com/author/Steve-Martin"
+  }
+]
